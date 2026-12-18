@@ -1,0 +1,12 @@
+Wither Turns Skeletons: unofficial AI-assisted NeoForge 1.21.1 adaptation.
+Original gameplay and Fabric publication: DaFuqs (CurseForge account DaFuqsy).
+Exact original: https://github.com/DaFuqs/WitherTurnsSkeletons/tree/6307c195a0347f47db194321e1f3743af532ca25
+Original release https://modrinth.com/mod/witherturnsskeletons/version/4wXnalMU (Fabric 1.2.0).
+The exact original release and its source metadata declare MIT. The old archives
+did not contain a standalone full notice; LICENSE is unmodified from the official
+author repository at https://raw.githubusercontent.com/DaFuqs/WitherTurnsSkeletons/097f9e7e492f8bb0f288333477d264211e2dcd3b/LICENSE
+Original logo/artwork is not distributed; no custom assets, packets or synced data slots.
+This adaptation preserves normal generated identities and the native conversion sound;
+the upstream pre-conversion shake is intentionally not carried over. The vanilla
+Wither effect still deals its normal damage. Native conversion or entity-add
+veto leaves the original Skeleton and its equipment intact.

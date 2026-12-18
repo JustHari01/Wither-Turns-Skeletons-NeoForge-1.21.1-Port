@@ -1,0 +1,11 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.150'
+}
+group='dev.hariporter'
+version='1.2.0-alpha.1'
+java.toolchain.languageVersion=JavaLanguageVersion.of(21)
+neoForge { version='21.1.268' }
+tasks.withType(JavaCompile).configureEach { options.encoding='UTF-8'; options.release=21 }
+tasks.withType(AbstractArchiveTask).configureEach { preserveFileTimestamps=false; reproducibleFileOrder=true }
+tasks.named('jar') { archiveFileName='wither-turns-skeletons-neoforge-1.21.1-1.2.0-alpha.1.jar'; from('LICENSE'); from('NOTICE.txt') }

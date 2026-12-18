@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="witherturnsskeletons"
+version="1.2.0-alpha.1"
+displayName="Wither Turns Skeletons (Unofficial NeoForge Port)"
+authors="DaFuqs (original), Hari_Porter (unofficial NeoForge adaptation)"
+displayURL="https://modrinth.com/mod/witherturnsskeletons/version/4wXnalMU"
+description="Regular skeletons affected by Wither start a persisted countdown to become Wither Skeletons. This Alpha preserves the normal conversion sound and equipment, but omits the Fabric build's cosmetic warning shake."
+[[dependencies.witherturnsskeletons]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.witherturnsskeletons]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[mixins]]
+config="wither-turns-skeletons.mixins.json"

@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.hariporter.witherskeletons.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SkeletonWitherConversionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
